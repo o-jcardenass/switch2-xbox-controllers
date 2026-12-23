@@ -1,0 +1,11 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.bin
+*.log
+__pycache__/
+# private: research, logs, images, notes
+private/
+CLAUDE.md
+.claude/

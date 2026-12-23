@@ -1,0 +1,6 @@
+dependencies:
+  idf: ">=6.1"
+  espp/switch2_pro:
+    version: "1.6.0"
+    override_path: "../vendor/espp__switch2_pro"   # patched, see src/switch2_pro.cpp
+  espressif/led_strip: "^3.0.0"
